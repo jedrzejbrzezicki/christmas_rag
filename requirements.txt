@@ -37,3 +37,4 @@ sqlalchemy>=2
 alembic
 psycopg[binary]
 pgvector
+rank-bm25

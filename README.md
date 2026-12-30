@@ -1,7 +1,7 @@
 # Incremental RAG Data Platform (Phase 1)
 
     python -m venv .venv && source .venv/bin/activate
-    pip install -e ".[dev]"
+    pip install -r requirements.txt   # Python 3.11 or 3.12
     docker compose up -d --wait
     alembic upgrade head
     python -m app.database.seed

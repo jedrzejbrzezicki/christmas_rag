@@ -1,0 +1,7 @@
+[
+  {"question": "How do I restore factory settings on the AX200?", "file": "AX200_manual.pdf", "section": "Factory reset"},
+  {"question": "Can I mount the AX200 outside?", "file": "AX200_manual.pdf", "section": "Overview and specifications"},
+  {"question": "Which address opens the setup page?", "file": "AX200_manual.pdf", "section": "Initial setup"},
+  {"question": "How can I rename my network?", "file": "AX200_manual.pdf", "section": "Wireless settings"},
+  {"question": "There is no internet connection, what should I check?", "file": "AX200_manual.pdf", "section": "Troubleshooting"}
+]
